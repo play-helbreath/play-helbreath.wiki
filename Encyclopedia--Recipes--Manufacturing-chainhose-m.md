@@ -1,0 +1,46 @@
+# ChainHose(M) (Manufacturing)
+
+This manufacturing recipe produces ChainHose(M).
+
+## Availability
+
+Use Manufacturing with the required tool and ingredients.
+
+## At a glance
+
+| Property | Value |
+| --- | --- |
+| Method | Manufacturing |
+| Output quantity | 1 items |
+| Required mastery | 50 % |
+| Training stops at | 60 % |
+| Base experience on success | 2d12 dice |
+
+## Ingredients
+
+- SilverIngot ×1
+- IronIngot ×2
+- SuperCoal ×1
+- OrcLeather ×1
+
+## Making the item
+
+Open ManufacturingHammer and select the recipe. Fill every required ingredient slot. The success chance is your Manufacturing mastery. A failed attempt preserves the ingredients; a successful attempt spends the listed quantities. The item goes into your inventory or onto the ground if it cannot fit. Training increases only while your mastery is below this recipe's training limit.
+
+## Relationships
+
+| Relationship | Subject | Details |
+| --- | --- | --- |
+| Produces | [ChainHose(M)](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Items--Chainhose-m) | 1 item; Manufacturing |
+| Requires | [IronIngot](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Items--Ironingot) | 2 items |
+| Requires | [OrcLeather](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Items--Orcleather) | 1 item |
+| Requires | [SilverIngot](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Items--Silveringot) | 1 item |
+| Requires | [SuperCoal](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Items--Supercoal) | 1 item |
+| Skill | [Manufacturing](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Skills--Manufacturing) |  |
+| Tool | [ManufacturingHammer](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Items--Manufacturinghammer) |  |
+
+## Related guides
+
+- [Manufacturing](https://github.com/play-helbreath/play-helbreath/wiki/Game-systems--Manufacturing)
+
+[Browse recipes](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Recipes--Index).

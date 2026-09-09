@@ -1,0 +1,51 @@
+# Creatures
+
+| Name | Description |
+| --- | --- |
+| [Abaddon](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Abaddon) | Abaddon is a wild creature. |
+| [Amphis](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Amphis) | Amphis is a wild creature. |
+| [Barlog](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Barlog) | Barlog is a wild creature. |
+| [Beholder](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Beholder) | Beholder is a wild creature. |
+| [Cannibal-Plant](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Cannibal-plant) | Cannibal-Plant is a wild creature. |
+| [Cat](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Cat) | Cat is a neutral creature. |
+| [Centaurus](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Centaurus) | Centaurus is a wild creature. |
+| [Claw-Turtle](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Claw-turtle) | Claw-Turtle is a wild creature. |
+| [Clay-Golem](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Clay-golem) | Clay-Golem is a wild creature. |
+| [Cyclops](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Cyclops) | Cyclops is a wild creature. |
+| [Dark-Elf](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Dark-elf) | Dark-Elf is a wild creature. |
+| [Demon](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Demon) | Demon is a wild creature. |
+| [DireBoar](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Direboar) | DireBoar is a wild creature. |
+| [Ettin](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Ettin) | Ettin is a wild creature. |
+| [Fire-Wyvern](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Fire-wyvern) | Fire-Wyvern is a wild creature. |
+| [Frost](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Frost) | Frost is a wild creature. |
+| [Gagoyle](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Gagoyle) | Gagoyle is a wild creature. |
+| [Giant-Ant](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Giant-ant) | Giant-Ant is a wild creature. |
+| [Giant-Crayfish](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Giant-crayfish) | Giant-Crayfish is a wild creature. |
+| [Giant-Frog](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Giant-frog) | Giant-Frog is a wild creature. |
+| [Giant-Lizard](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Giant-lizard) | Giant-Lizard is a wild creature. |
+| [Giant-Plant](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Giant-plant) | Giant-Plant is a wild creature. |
+| [Hellbound](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Hellbound) | Hellbound is a wild creature. |
+| [Hellclaw](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Hellclaw) | Hellclaw is a wild creature. |
+| [Ice-Golem](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Ice-golem) | Ice-Golem is a wild creature. |
+| [Liche](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Liche) | Liche is a wild creature. |
+| [MasterMage-Orc](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Mastermage-orc) | MasterMage-Orc is a wild creature. |
+| [Minotaurs](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Minotaurs) | Minotaurs is a wild creature. |
+| [Mountain-Giant](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Mountain-giant) | Mountain-Giant is a wild creature. |
+| [Nizie](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Nizie) | Nizie is a wild creature. |
+| [Orc](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Orc) | Orc is a wild creature. |
+| [Orc-Mage](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Orc-mage) | Orc-Mage is a wild creature. |
+| [Orge](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Orge) | Orge is a wild creature. |
+| [Rabbit](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Rabbit) | Rabbit is a neutral creature. |
+| [Rudolph](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Rudolph) | Rudolph is a wild creature. |
+| [Scorpion](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Scorpion) | Scorpion is a wild creature. |
+| [Skeleton](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Skeleton) | Skeleton is a wild creature. |
+| [Slime](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Slime) | Slime is a wild creature. |
+| [Stalker](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Stalker) | Stalker is a wild creature. |
+| [Stone-Golem](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Stone-golem) | Stone-Golem is a wild creature. |
+| [Tentocle](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Tentocle) | Tentocle is a wild creature. |
+| [Tigerworm](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Tigerworm) | Tigerworm is a wild creature. |
+| [Troll](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Troll) | Troll is a wild creature. |
+| [Unicorn](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Unicorn) | Unicorn is a neutral creature. |
+| [WereWolf](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Werewolf) | WereWolf is a wild creature. |
+| [Wyvern](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Wyvern) | Wyvern is a wild creature. |
+| [Zombie](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Creatures--Zombie) | Zombie is a wild creature. |

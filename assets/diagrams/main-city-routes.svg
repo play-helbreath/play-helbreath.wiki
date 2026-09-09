@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title description">
+<title id="title">Main city routes</title>
+<desc id="description">The starting area leads to Aresden Farm and Elvine Farm. Each farm connects to its city. Both cities connect to Middleland. Arrows show travel direction; spacing does not represent geography.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d7c18e"/></marker></defs>
+<rect width="1000" height="500" fill="#171a1a"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="38" fill="#e7d09a" font-size="27">Main city routes</text>
+<text x="30" y="67" fill="#c3c9c9" font-size="17">Route schematic — distances and positions are not geographic.</text>
+<path d="M151.0 287.0 L151.0 369.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M159.0 369.0 L159.0 287.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M268.0 412.0 L387.0 412.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M411.5 149.9 L243.5 214.1" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M588.5 149.9 L756.5 214.1" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M841.0 287.0 L841.0 369.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M849.0 369.0 L849.0 287.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M732.0 404.0 L613.0 404.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M387.0 404.0 L268.0 404.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<path d="M613.0 412.0 L732.0 412.0" stroke="#d7c18e" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="395" y="85" width="210" height="62" rx="5" fill="#252e30" stroke="#809496"/>
+<text x="500" y="122" text-anchor="middle" fill="#f0f0e9" font-size="19">Starting map</text>
+<rect x="50" y="217" width="210" height="62" rx="5" fill="#252e30" stroke="#809496"/>
+<text x="155" y="254" text-anchor="middle" fill="#f0f0e9" font-size="19">Aresden Farm</text>
+<rect x="740" y="217" width="210" height="62" rx="5" fill="#252e30" stroke="#809496"/>
+<text x="845" y="254" text-anchor="middle" fill="#f0f0e9" font-size="19">Elvine Farm</text>
+<rect x="50" y="377" width="210" height="62" rx="5" fill="#252e30" stroke="#809496"/>
+<text x="155" y="414" text-anchor="middle" fill="#f0f0e9" font-size="19">Aresden</text>
+<rect x="395" y="377" width="210" height="62" rx="5" fill="#252e30" stroke="#809496"/>
+<text x="500" y="414" text-anchor="middle" fill="#f0f0e9" font-size="19">Middleland</text>
+<rect x="740" y="377" width="210" height="62" rx="5" fill="#252e30" stroke="#809496"/>
+<text x="845" y="414" text-anchor="middle" fill="#f0f0e9" font-size="19">Elvine</text>
+<text x="30" y="479" fill="#c3c9c9" font-size="16">Follow a map’s exit instructions for exact entry tiles and arrival points.</text>
+</g></svg>

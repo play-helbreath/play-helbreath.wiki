@@ -1,0 +1,122 @@
+# Helbreath Compendium
+
+This is the fact book. Use it when you need the record for one named thing: what it is, what it does, and how it connects to other things.
+
+How those things behave as systems belongs in [How Helbreath Works](https://github.com/play-helbreath/play-helbreath/wiki/Game-systems--README). Places as a geographic whole belong in the world atlas. Exact formulas belong in the rules reference.
+
+## Look up by kind
+
+- **[Items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Items)** — weapons, armor, clothing, potions, food, materials, manuals, and other things you can carry or wear (**560** names).
+- **[Weapons](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Weapons)** — 110 physical-attack rows: dice, slot, skill, endurance, price.
+- **[Armor](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Armor)** — 80 Tom armor rows: slot, defense, soak, gender, endurance, price.
+- **[Clothing](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Clothing)** — 31 ShopKeeper-W cloth rows: robes, shirts, capes, boots, Santa.
+- **[Shields](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Shields)** — 11 left-hand rows: defense, soak, endurance, price.
+- **[Bows](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Bows)** — 6 two-hand Archery rows: dice, speed, endurance, price.
+- **[Arrows](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Arrows)** — 2 piles: **Arrow** and **PoisonArrow**. Shop packs are not rows.
+- **[Wands](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Wands)** — 17 Staff-Attack rows: stick dice, mana-save, endurance, price.
+- **[Food](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Food)** — 28 hunger rows: dice, bound, weight, price.
+- **[Potions](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Potions)** — 25 eat bottles: HP / MP / SP, look, firm-stamina, thaw.
+- **[Manuals](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Manuals)** — 22 named manuals plus **DilutionPotion**: skill **20%** or a spell bit.
+- **[Scrolls](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Scrolls)** — 9 MAGIC clicks: Recall, Invisibility, Detect, Heldenian hire.
+- **[Tools](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Tools)** — 6 gather and craft icons: Hoe, PickAxe, rod, bowl, hammer, vessel.
+- **[Materials](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Materials)** — 12 refined rows plus ores, gems, and hides.
+- **[Quest items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Quest-items)** — William prizes: **Gold** only; no fetch icon.
+- **[Event items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Event-items)** — 19 war and arena papers: tickets, flags, soldier scrolls.
+- **[Rare items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Rare-items)** — prefixes on ordinary weapons, wands, and Tom armor.
+- **[Unique items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Unique-items)** — named Excaliber / Xelima / Merien rows and fade jewelry.
+- **[Hero items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Hero-items)** — 28 city-hall `aHero` / `eHero` clothes and city capes.
+- **[DK items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Dk-items)** — 30 DarkKnight / DarkMage rows and Black Temple names.
+- **[Angel items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Angel-items)** — four **AngelicPandent** left-finger rows.
+- **[Slate items](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Slate-items)** — four **Acient** corners and one completed tablet.
+- **[Item sources](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Item-sources)** — verified non-drop first sources; Purchase availability is unconfirmed.
+- **[Drop tables](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Drop-tables)** — 21 fade lists both ways; all **47** hunt names linked; no invented farm dice.
+- **[Item uses](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Item-uses)** — family to owner for a bag double-click.
+- **[Recipe inputs](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Recipe-inputs)** — ingredient to alchemy / anvil / vessel.
+- **[Spells](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spells)** — **65** F7 names: circle, category, and how you learn.
+- **[Spell families](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-families)** — damage, healing, protection, status, field, summoning, movement, utility.
+- **[Spell requirements](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-requirements)** — ReqInt and extra study / cast gates.
+- **[Spell costs](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-costs)** — tower Gold and catalogue mana for every name.
+- **[Spell targets](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-targets)** — target kind and footprint for every name.
+- **[Spell values](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-values)** — dice, poison level, and other magnitudes.
+- **[Spell durations](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-durations)** — Last, freeze, fields, summon, recast.
+- **[Spell effects](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Spell-effects)** — outcome to owner for every name.
+- **[Magic and skills](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Magic-skills)** — F8 skill index; **18** names plus six `????` slots.
+- **[Skill requirements](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Skill-requirements)** — extra gates to learn or begin a use.
+- **[Skill mastery catalogue](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Skill-mastery)** — first write, what trains, and the ceiling.
+- **[Skill activities](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Skill-activities)** — what each F8 row lets you do.
+- **[Skill outputs](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Skill-outputs)** — what a success or fail leaves behind.
+- **[Creatures](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creatures)** — **47** hunt names: type, size, side, element.
+- **[NPCs](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Npcs)** — **13** resident names: type, side, and service.
+- **[NPC locations](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Npc-locations)** — **22** civic NPC locations and street-box counts.
+- **[NPC services](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Npc-services)** — every resident name to its buttons.
+- **[NPC dialogue](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Npc-dialogue)** — every Talk path and trigger.
+- **[NPC quests](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Npc-quests)** — William only; **84** `from` **4** rows.
+- **[Bosses](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Bosses)** — **8** major encounters: class, maps, specials, event, reward owners.
+- **[Creature statistics](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creature-statistics)** — **47** hunt pools: HD, dice, reach, tempo, magic, ExpDice.
+- **[Creature locations](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creature-locations)** — **47** names to regions and live-or-not conditions.
+- **[Creature spawns](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creature-spawns)** — create kind, linger, and refill for every hunt name.
+- **[Creature summons](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creature-summons)** — **11** follower names; unused Troll slot.
+- **[Creature tames](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creature-tames)** — all **47** hunt bands; Helbreath never attaches.
+- **[Event actors](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Creature-event)** — the other **55** actor catalog names. Town and event names stay in the [creature and NPC index](https://github.com/play-helbreath/play-helbreath/wiki/World--Actors). Shared numbers are [creature statistics](https://github.com/play-helbreath/play-helbreath/wiki/Game-systems--Creature-statistics).
+- **[Quests](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Quests)** — William’s **84** mission list rows.
+- **[Quest givers](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Quest-givers)** — William **Talk** only.
+- **[Quest objectives](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Quest-objectives)** — hunt / observe / Crusade checks.
+- **[Quest rewards](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Quest-rewards)** — every slot and contribution.
+- **[Recipes](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Recipes)** — **141** mix outputs; three windows.
+- **[Alchemy recipes](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Alchemy-recipes)** — all **19** alchemy recipe list bowls.
+- **[Manufacturing recipes](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Manufacturing-recipes)** — all **97** anvil rows.
+- **[Crafting recipes](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Crafting-recipes)** — all **25** vessel rows.
+- **[Shops](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Shops)** — **10** shop-floor maps.
+- **[Shop inventories](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Shop-inventories)** — purchase behavior and availability.
+- **[Repair services](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Repair-services)** — Tom and ShopKeeper-W only.
+- **[Banks](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Banks)** — Howard’s **120** rows; six doors.
+- **[Warehouses](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Warehouses)** — six interiors; extra city doors.
+- **[Guild services](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Guild-services)** — Kennedy’s six hall lines.
+- **[Teleporters](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Teleporters)** — William and Gail teleport lists; other movers.
+- **[Teleport routes](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Teleport-routes)** — every edge family; tiles on exits.
+- **[Status effects](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Status-effects)** — every kind and the slate slot.
+- **[Dynamic objects](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Dynamic-objects)** — **14** tile sprites.
+- **[Fields](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Fields)** — six ticking target names.
+- **[Event structures](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Event-structures)** — Crusade and Heldenian structures.
+- **[War units](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--War-units)** — commander recalls and Heldenian hires.
+- **[Notifications](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Notifications)** — pale-green families, not chat.
+- **[Map residents](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-residents)** — civic, street, hunt, and event families.
+- **[Map resources](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-resources)** — water, sprites, veins, plots.
+- **[Event maps](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Event-maps)** — which maps each mode uses.
+- **[Event objectives](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Event-objectives)** — what each mode asks you to do.
+- **[Event rewards](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Event-rewards)** — what each mode pays.
+- **Quests, recipes, and services** — production recipes, shops, banks, warehouses, and teleporters.
+- **[Maps](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Maps)** — name, size, region, family, and type for every hosted map.
+- **[Map entries and exits](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-exits)** — start tiles, painted doors, and target landing squares.
+- **[Map walkability](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-walkability)** — open tiles, the Helbreath rim, and door bits.
+- **[Map restrictions](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-restrictions)** — level caps, enemy-town, and event locks.
+- **[Map buildings](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-buildings)** — telescope names, doors, and interiors.
+- **[Map safe zones](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-safe-zones)** — no-attack pads and safe interiors.
+- **[Map NPCs](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-npcs)** — civic NPC locations, street Guards, and town folk.
+- **[Map creatures and spawns](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-spawns)** — spot boxes and random tables.
+- **[Map shops](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-shops)** — ShopKeeper-W floors and street doors.
+- **[Map services](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-services)** — halls, repair, bank, target, and study counters.
+- **[Map fishing](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-fishing)** — water tiles and placed-sprite points.
+- **[Map minerals](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-minerals)** — dungeon veins and ore tables.
+- **[Map farms](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-farms)** — farm-bit fields and city plots.
+- **[Map other resources](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-other-resources)** — Energy Sphere structures, strike buildings, and calendar piles.
+- **[Map teleports](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-teleports)** — William and Gail teleport rows.
+- **[Map event roles](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-event-roles)** — Crusade overlay, Heldenian, Apocalypse, and leftover modes.
+- **[Map day and night](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-day-night)** — who follows the clock, who stays day.
+- **[Map weather](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-weather)** — rain, snow, and Icebound.
+- **[Map music](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-music)** — BGM by map name, carol, and rain loop.
+- **[Map visuals](https://github.com/play-helbreath/play-helbreath/wiki/Encyclopedia--Tables--Map-visuals)** — tile families, shared civic floors, otherworld packs.
+- **[Find an NPC](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-npc)** — name to hall, street box, or stand tile.
+- **[Find a creature](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-creature)** — hunt name to spots, random maps, summons.
+- **[Find an item source](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-item)** — kind to owner and gather names.
+- **[Find a shop](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-shop)** — Shop and BlackSmith floors.
+- **[Find a service](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-service)** — action to hall.
+- **[Find a resource](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-resource)** — fish, veins, farm plots.
+- **[Find a teleport route](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-teleport)** — target-first hall, ticket, Recall, and door travel.
+- **[Find an event location](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-event)** — mode to battlefield, overlay, and access hall.
+- **[Find a safe zone](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-safe-zone)** — no-attack interiors and field pads.
+- **[Find a fight zone](https://github.com/play-helbreath/play-helbreath/wiki/World--Find-fight-zone)** — Arena 1–8 booking maps, plus hosted `fightzone9`.
+- **World and effects** — status effects and other world objects that are not inventory or actors.
+- **Connections** — what drops what, where an item comes from, and what uses a material or recipe.
+
+If you do not know the name yet, start from the kind that matches what you saw in the game, then browse that list.
